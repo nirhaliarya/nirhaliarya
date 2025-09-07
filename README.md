@@ -4,10 +4,6 @@
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nirhaliarya&label=Profile+Views&color=blueviolet&style=flat-square" alt="nirhaliarya" />
-</p>
-
-<p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
     <img src="https://github-profile-trophy.vercel.app/?username=nirhaliarya&theme=tokyonight&no-frame=true&margin-w=10&row=1&column=6" alt="trophies"/>
   </a>
